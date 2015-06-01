@@ -20,7 +20,7 @@ IMPORTANT:  This is the repo's FAQ, if you're looking for the FAQ for GOL itself
 
 **Q:** My issue/PR was closed!
 
-**A:** Somebody probably commented and solved your issue, or it was opened a long time ago.  If it's a PR, check to see if there's a commit message right before it was closed.  If so, pahimar either pulled your PR or found a different way to do it.
+**A:** Somebody probably commented and solved your issue, or it was opened a long time ago.  If it's a PR, check to see if there's a commit message right before it was closed.  If so, SoulSkin either pulled your PR or found a different way to do it.
 
 
 (copied from https://github.com/pahimar/Equivalent-Exchange-3/wiki/Frequently-Asked-Questions)
